@@ -1,63 +1,107 @@
-# 🖥️ OpenCV and Machine Learning Practice
+# 🖥️ OpenCV & Machine Learning Practice
 
-### Python | OpenCV | Image Processing | Computer Vision
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-Computer%20Vision-green?logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-Numerical%20Computing-blue?logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Learning-orange" />
+</p>
 
-Welcome to my **OpenCV and Machine Learning Practice Repository!**
+### A collection of Python implementations and practical exercises in Image Processing, Computer Vision and Machine Learning.
 
-This repository contains Python programs and practical exercises completed as part of my online Machine Learning course. It documents my hands-on learning journey in image processing, computer vision, face detection, face recognition, and related concepts.
+Welcome to my **OpenCV & Machine Learning Practice Repository!**
 
-The objective of this repository is to strengthen my programming skills and gain practical experience by implementing computer vision techniques using Python and OpenCV.
+This repository contains Python programs and hands-on exercises completed as part of my online Machine Learning course.
+
+Through these implementations, I am exploring fundamental computer vision concepts, image manipulation techniques, face detection, face recognition and camera-based applications.
+
+The main objective is to strengthen my Python programming skills and gain practical experience with computer vision technologies.
+
+---
+
+## 📌 Table of Contents
+
+- [Topics Covered](#-topics-covered)
+- [Technologies Used](#-technologies-used)
+- [Repository Structure](#-repository-structure)
+- [Program Overview](#-program-overview)
+- [Installation and Setup](#-installation-and-setup)
+- [Learning Objectives](#-learning-objectives)
+- [Future Improvements](#-future-improvements)
+- [Author](#-author)
 
 ---
 
 ## 📚 Topics Covered
 
-- **Image Processing** – Image conversion and manipulation.
-- **Face Detection** – Detecting human faces using Haar Cascade classifiers.
-- **Face Recognition** – Exploring Fisherface-based face recognition.
-- **Computer Vision** – Working with camera input and video frames.
-- **Color Calibration** – Experimenting with color detection and calibration.
-- **Machine Learning Practice** – Exploring practical ML-related programs.
+| Topic | Description |
+|---|---|
+| Image Processing | Image conversion and manipulation |
+| Face Detection | Face detection using Haar Cascade |
+| Face Recognition | Exploring Fisherface techniques |
+| Computer Vision | Camera input and video frame processing |
+| Color Calibration | Color-related image processing exercises |
+| Machine Learning | Practical experiments and implementations |
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🛠️ Technologies Used
 
-| Technology | Purpose |
+| Technology | Application |
 |---|---|
-| Python | Programming language |
+| Python | Core programming language |
 | OpenCV | Image processing and computer vision |
 | NumPy | Numerical and array operations |
-| Git & GitHub | Version control and code management |
+| Git | Version control |
+| GitHub | Code hosting and project management |
 
 ---
 
 ## 📂 Repository Structure
 
 ```text
-OpenCV-and-ML-Practice/
+openCv-and-ML-Practice/
 │
 ├── datasets/
 │
+├── FaceDetection.py
 ├── camera_phn.py
 ├── colorCalibration.py
-├── FaceDetection.py
 ├── facial_emotions.py
 ├── fisherface.py
-├── flower.py
-├── graynew.py
 ├── haarcascade.py
 ├── haarcascade_frontalface_default.xml
 ├── jpgtogray.py
 ├── pngtojpg.py
 ├── read_frame_from_camera.py
 │
+├── flower.jpg
+├── graynew.png
+│
 ├── README.md
 ├── LICENSE
 └── .gitignore
 ```
 
-*Note: The structure above highlights the main files. Additional course exercises and image resources are also included in the repository.*
+---
+
+## 💻 Program Overview
+
+The repository includes the following practical exercises:
+
+| Program | Description |
+|---|---|
+| `FaceDetection.py` | Face detection exercise |
+| `haarcascade.py` | Haar Cascade-related implementation |
+| `fisherface.py` | Fisherface-based face recognition exercise |
+| `facial_emotions.py` | Facial emotion-related exercise |
+| `camera_phn.py` | Camera-related processing |
+| `read_frame_from_camera.py` | Reading frames from a camera |
+| `colorCalibration.py` | Color calibration exercise |
+| `jpgtogray.py` | JPEG image to grayscale conversion |
+| `pngtojpg.py` | PNG to JPG conversion |
+
+**Note:** These descriptions are based on the program filenames and course topics. Refer to the individual Python files for their complete implementations and requirements.
 
 ---
 
@@ -66,24 +110,26 @@ OpenCV-and-ML-Practice/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/jaishree-cse/openCV-and-ML-Practice.git
+git clone https://github.com/jaishree-cse/openCv-and-ML-Practice.git
 ```
 
 ### 2. Navigate to the project directory
 
 ```bash
-cd openCV-and-ML-Practice
+cd openCv-and-ML-Practice
 ```
 
-### 3. Install the required libraries
+### 3. Install the basic dependencies
 
 ```bash
 pip install opencv-python numpy
 ```
 
-Some individual programs may require additional Python libraries.
+Some programs may require additional libraries or OpenCV contrib modules depending on their implementation.
 
 ### 4. Run a Python program
+
+For example:
 
 ```bash
 python FaceDetection.py
@@ -91,24 +137,29 @@ python FaceDetection.py
 
 Replace the filename with the program you want to execute.
 
+**Note:** Some programs may require a webcam, image dataset or additional input files to run successfully.
+
 ---
 
 ## 🎯 Learning Objectives
 
-- Develop practical Python programming skills.
-- Understand fundamental image processing operations.
-- Explore face detection and recognition techniques.
+- Strengthen Python programming fundamentals.
+- Understand basic image processing operations.
+- Explore face detection and face recognition.
 - Gain hands-on experience with OpenCV.
-- Practice implementing computer vision concepts.
-- Maintain and document practical coding exercises using GitHub.
+- Understand camera-based image and video processing.
+- Practice implementing computer vision techniques.
+- Maintain practical coding exercises using Git and GitHub.
 
 ---
 
-## 📈 Learning Journey
+## 🚀 Future Improvements
 
-This repository represents my continuous learning journey in Machine Learning and Computer Vision.
-
-I will continue updating it with new implementations, experiments, improvements, and concepts as I progress.
+- Add more computer vision implementations.
+- Include sample output screenshots.
+- Improve code documentation and comments.
+- Explore additional image processing techniques.
+- Experiment with more machine learning applications.
 
 ---
 
@@ -120,6 +171,10 @@ B.Tech – Computer Science and Engineering
 
 GitHub: [@jaishree-cse](https://github.com/jaishree-cse)
 
+Repository: [OpenCV & ML Practice](https://github.com/jaishree-cse/openCv-and-ML-Practice)
+
 ---
 
-⭐ If you find this repository useful, feel free to explore the code and follow my learning journey!
+⭐ If you find this repository interesting, feel free to explore the implementations and follow my learning journey!
+
+*This repository is maintained as a record of my practical learning and experimentation in Python, OpenCV and Machine Learning.*
