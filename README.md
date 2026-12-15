@@ -62,8 +62,6 @@ The main objective is to strengthen my Python programming skills and gain practi
 ```text
 openCv-and-ML-Practice/
 │
-├── datasets/
-│
 ├── FaceDetection.py
 ├── camera_phn.py
 ├── colorCalibration.py
